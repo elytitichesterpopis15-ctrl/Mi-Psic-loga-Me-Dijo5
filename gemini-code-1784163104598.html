@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mi Psicóloga Me Dijo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background-color: #FAF6F0; font-family: sans-serif; overflow-x: hidden; }
+        #root { width: 100%; max-width: 500px; margin: 0 auto; padding: 15px; box-sizing: border-box; }
+        .glass-card { background: rgba(255, 255, 255, 0.82); backdrop-filter: blur(10px); border-radius: 15px; border: 1px solid rgba(255, 255, 255, 0.6); padding: 20px; margin-bottom: 20px; width: 100%; box-sizing: border-box; }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <!-- Aquí se montará tu app de React -->
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.22.17/babel.min.js"></script>
+
+    <script type="text/babel">
+        // Tu código de React va aquí abajo
+        const App = () => {
+            return (
+                <div className="glass-card">
+                    <h1 className="text-xl font-bold">Mi Psicóloga Me Dijo</h1>
+                    <p>App cargada y optimizada para móvil.</p>
+                </div>
+            );
+        };
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
